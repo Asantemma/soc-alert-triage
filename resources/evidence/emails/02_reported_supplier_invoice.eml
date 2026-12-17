@@ -1,0 +1,48 @@
+X-MyFirstHack-Training: This is a synthetic training email from the MyFirstHack
+ SOC project series. Every domain, IP and link is reserved or fictional and
+ cannot resolve. The attachment is omitted from this training copy. Nothing in
+ this file is live.
+Received: from LON-EX-02.cloudora.io (203.0.113.5) by
+ LON-EX-01.cloudora.io (203.0.113.4) with Microsoft SMTP Server (TLS) id
+ 15.2.1544.11; Tue, 1 Sep 2026 08:19:44 +0000
+Received: from mail.meridianoffice.example (198.18.222.14) by
+ protection.cloudora.io (203.0.113.6) with Microsoft SMTP Server (TLS) id
+ 15.2.1544.11; Tue, 1 Sep 2026 08:19:42 +0000
+Authentication-Results: spf=pass (sender IP is 198.18.222.14)
+ smtp.mailfrom=meridianoffice.example; dkim=none (message not signed);
+ dmarc=none action=none header.from=meridianoffice.example
+From: Meridian Office Supplies Accounts <billing@meridianoffice.example>
+To: <lucas.ford@cloudora.io>
+Subject: Overdue invoice INV-2214, second reminder
+Date: Tue, 1 Sep 2026 08:19:40 +0000
+Message-ID: <20260901081940.8842@mail.meridianoffice.example>
+Return-Path: billing@meridianoffice.example
+Reply-To: billing@meridianoffice.example
+Content-Type: multipart/mixed; boundary="=-inv2214-boundary"
+MIME-Version: 1.0
+
+--=-inv2214-boundary
+Content-Type: text/plain; charset="utf-8"
+
+Dear accounts team,
+
+Please find attached our second reminder for invoice INV-2214, issued 18
+July 2026, amount 1,847.20 GBP, now 30 days overdue.
+
+We would appreciate settlement within 7 days to avoid a late payment
+charge. Remittance details are included in the attached invoice.
+
+Kind regards,
+Accounts Receivable
+Meridian Office Supplies Ltd
+
+--=-inv2214-boundary
+Content-Type: application/pdf; name="INV-2214.pdf"
+Content-Disposition: attachment; filename="INV-2214.pdf"
+Content-Transfer-Encoding: base64
+
+[Attachment omitted from this training copy. In the live scenario the
+attachment has not yet been detonated or scanned. See the
+X-MyFirstHack-Training header.]
+
+--=-inv2214-boundary--

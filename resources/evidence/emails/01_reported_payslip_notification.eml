@@ -1,0 +1,33 @@
+X-MyFirstHack-Training: This is a synthetic training email from the MyFirstHack
+ SOC project series. Every domain, IP and link is reserved or fictional and
+ cannot resolve. Nothing in this file is live.
+Received: from LON-EX-02.cloudora.io (203.0.113.5) by
+ LON-EX-01.cloudora.io (203.0.113.4) with Microsoft SMTP Server (TLS) id
+ 15.2.1544.11; Tue, 1 Sep 2026 07:45:03 +0000
+Received: from myhr-notify.cloudora.io (203.0.113.8) by
+ LON-EX-02.cloudora.io (203.0.113.5) with Microsoft SMTP Server (TLS) id
+ 15.2.1544.11; Tue, 1 Sep 2026 07:45:02 +0000
+Authentication-Results: spf=pass (sender IP is 203.0.113.8)
+ smtp.mailfrom=cloudora.io; dkim=pass (signature was verified)
+ header.d=cloudora.io; dmarc=pass action=none header.from=cloudora.io
+From: Cloudora Payroll <payroll@cloudora.io>
+To: <james.holt@cloudora.io>
+Subject: Your August payslip is ready
+Date: Tue, 1 Sep 2026 07:45:01 +0000
+Message-ID: <PAY-2026-08-0417@myhr-notify.cloudora.io>
+Return-Path: payroll@cloudora.io
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+
+Hi James,
+
+Your payslip for August 2026 is now available in MyHR.
+
+View it here: https://myhr.cloudora.io/payslips
+
+You will be asked to sign in with your normal Cloudora account. As always,
+Payroll will never ask you to confirm your password or bank details by
+email.
+
+Tara Kemp
+People and Payroll, Cloudora
